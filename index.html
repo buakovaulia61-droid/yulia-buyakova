@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Юлия Буякова · MLM-платформа с ИИ для роста без спама</title>
+    <meta
+      name="description"
+      content="Личная визитка Юлии Буяковой. Открытая MLM-платформа на базе ИИ для сетевиков любых компаний: нейроворонки, рекрутинг без спама и экономия личного времени."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Onest:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("yb-theme");
+          if (saved === "dark" || saved === "light") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="#top" aria-label="Юлия Буякова, на главную">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span id="brand-name">Юлия Буякова</span>
+        </a>
+
+        <nav class="desktop-nav" id="desktop-nav" aria-label="Основная навигация"></nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Переключить тему оформления"
+            title="Переключить тему"
+          >
+            <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+            <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+          </button>
+
+          <a class="btn btn-primary header-cta js-bot-cta" href="#bot">
+            <span>Перейти в Telegram-бот</span>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn burger-btn"
+            id="burger-btn"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg id="burger-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg id="burger-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" hidden>
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-menu-links" id="mobile-nav" aria-label="Мобильная навигация"></nav>
+      <div class="mobile-menu-footer">
+        <a class="btn btn-primary js-bot-cta" href="#bot">
+          <span>Перейти в Telegram-бот</span>
+        </a>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. HERO -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy js-reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span id="hero-eyebrow">Личный бренд · MLM и ИИ · РФ</span>
+            </div>
+            <h1 class="hero-title" id="hero-title">MLM-платформа с ИИ для роста без спама</h1>
+            <p class="hero-subtitle" id="hero-subtitle">
+              Меня зовут Юлия Буякова. Создаю открытую ИИ-систему для сетевиков любых компаний: рост дохода и экономия личного времени.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary js-bot-cta" href="#bot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 5L2 12.5l7 2.5M21 5l-2.5 14-6-4.5M21 5L9 15m0 0v4.5l3.5-3.2" />
+                </svg>
+                <span>Перейти в Telegram-бот</span>
+              </a>
+              <a class="btn btn-secondary" id="hero-secondary" href="#capabilities">
+                Посмотреть возможности
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media js-reveal">
+            <div class="photo-frame photo-frame--hero">
+              <img
+                id="hero-photo"
+                src="./images/owner-hero.jpg"
+                alt="Юлия Буякова, живой деловой портрет в тёмном пиджаке"
+                width="896"
+                height="1030"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ОБО МНЕ -->
+      <section class="section-pad about-section" id="about">
+        <div class="container about-grid">
+          <div class="js-reveal">
+            <div class="photo-frame photo-frame--about">
+              <img
+                id="about-photo"
+                src="./images/owner-about.jpg"
+                alt="Юлия Буякова, портрет для раздела Обо мне"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="js-reveal">
+            <h2 class="section-title" id="about-title">Почему я создаю эту платформу</h2>
+            <p class="about-lead" id="about-lead"></p>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+            <div class="facts-strip" id="about-facts"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ВОЗМОЖНОСТИ ПЛАТФОРМЫ -->
+      <section class="section-pad capabilities-section" id="capabilities">
+        <div class="container">
+          <div class="js-reveal">
+            <h2 class="section-title" id="cap-title">Какие возможности откроет платформа</h2>
+            <p class="section-subtitle" id="cap-subtitle"></p>
+          </div>
+
+          <div class="bento-grid" id="cap-grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. ЖИВАЯ ПРЕЗЕНТАЦИЯ HYPERFRAMES -->
+      <section class="section-pad motion-section" id="motion">
+        <div class="container">
+          <div class="motion-header js-reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span id="motion-eyebrow">Живая презентация · 8 секунд</span>
+            </div>
+            <h2 class="section-title" id="motion-title">Вся идея платформы за восемь секунд</h2>
+            <p class="section-subtitle" id="motion-subtitle"></p>
+          </div>
+
+          <div class="motion-shell js-reveal">
+            <div class="motion-stage-wrap" id="motion-stage-wrap">
+              <iframe
+                id="hyperframes-iframe"
+                class="motion-iframe"
+                src="./hyperframes/intro-motion/index.html"
+                title="Интерактивная 8-секундная презентация платформы Юлии Буяковой"
+              ></iframe>
+            </div>
+
+            <div class="motion-controls">
+              <div class="motion-btn-group">
+                <button type="button" class="motion-pill-btn is-active" id="hf-play-btn" aria-label="Воспроизвести или поставить на паузу">
+                  <svg id="hf-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 6v12M15 6v12" />
+                  </svg>
+                  <svg id="hf-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                    <path d="M8 6l10 6-10 6V6Z" />
+                  </svg>
+                  <span id="hf-play-label">Пауза</span>
+                </button>
+                <button type="button" class="motion-pill-btn" id="hf-restart-btn" aria-label="Запустить сначала">
+                  Сначала
+                </button>
+              </div>
+
+              <div class="motion-scrubber-wrap">
+                <input
+                  type="range"
+                  id="hf-range"
+                  class="motion-range"
+                  min="0"
+                  max="8"
+                  step="0.05"
+                  value="0"
+                  aria-label="Позиция воспроизведения анимации"
+                />
+                <span class="motion-time" id="hf-time">0.0s / 8.0s</span>
+              </div>
+
+              <div class="motion-beats" id="hf-beats"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ЧАСТЫЕ ВОПРОСЫ -->
+      <section class="section-pad faq-section" id="faq">
+        <div class="container faq-grid">
+          <div class="faq-intro js-reveal">
+            <h2 class="section-title" id="faq-title">Частые вопросы</h2>
+            <p class="section-subtitle" id="faq-subtitle"></p>
+          </div>
+          <div class="faq-list js-reveal" id="faq-list"></div>
+        </div>
+      </section>
+
+      <!-- 6. ФИНАЛЬНЫЙ ПРИЗЫВ -->
+      <section class="final-cta-section" id="bot">
+        <div class="container">
+          <div class="final-cta-card js-reveal">
+            <div class="final-cta-copy">
+              <h2 class="section-title" id="final-title">Готовы сделать первый шаг к росту без спама?</h2>
+              <p class="section-subtitle" id="final-subtitle"></p>
+            </div>
+            <a class="btn btn-primary js-bot-cta" href="#bot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 5L2 12.5l7 2.5M21 5l-2.5 14-6-4.5M21 5L9 15m0 0v4.5l3.5-3.2" />
+              </svg>
+              <span>Перейти в Telegram-бот</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Юлия Буякова</span>
+        <span id="footer-note">Информационная визитка без сбора персональных данных</span>
+        <a class="footer-top-link" href="#top">Наверх</a>
+      </div>
+    </footer>
+
+    <!-- Модалка подробностей возможности платформы -->
+    <div class="modal-backdrop" id="cap-modal" role="dialog" aria-modal="true" aria-labelledby="cap-modal-title" hidden>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <span class="modal-status" id="cap-modal-status">В разработке</span>
+            <h3 class="modal-title" id="cap-modal-title"></h3>
+          </div>
+          <button type="button" class="icon-btn js-modal-close" aria-label="Закрыть окно">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-block">
+            <div class="modal-block-label">Какую задачу решает</div>
+            <p id="cap-modal-problem"></p>
+          </div>
+          <div class="modal-block">
+            <div class="modal-block-label">Как это устроено в платформе</div>
+            <p id="cap-modal-solution"></p>
+          </div>
+          <div class="modal-block">
+            <div class="modal-block-label">Что это даёт вам</div>
+            <p id="cap-modal-outcome"></p>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a class="btn btn-primary js-bot-cta" href="#bot">Перейти в Telegram-бот</a>
+          <button type="button" class="btn btn-secondary js-modal-close">Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Модалка уведомления про Telegram-бот (пока ссылка-заглушка) -->
+    <div class="modal-backdrop" id="bot-modal" role="dialog" aria-modal="true" aria-labelledby="bot-modal-title" hidden>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <span class="modal-status">Статус запуска</span>
+            <h3 class="modal-title" id="bot-modal-title">Telegram-бот готовится к запуску</h3>
+          </div>
+          <button type="button" class="icon-btn js-modal-close" aria-label="Закрыть окно">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <p class="modal-notice-lead" id="bot-modal-message"></p>
+          <p class="modal-notice-detail" id="bot-modal-detail"></p>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary js-modal-close" id="bot-modal-ok">Понятно</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./vendor/gsap.min.js"></script>
+    <script src="./js/content.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

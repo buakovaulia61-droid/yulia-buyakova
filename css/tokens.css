@@ -1,0 +1,76 @@
+/* Цветовые и типографические токены (светлая тема по умолчанию + тёмная) */
+
+:root {
+  color-scheme: light;
+
+  /* Базовые поверхности (без чистого #ffffff) */
+  --bg: #f7f8f5;
+  --surface-card: #ffffff;
+  --surface-subtle: #edf2e8;
+  --surface-accent: #e5f3d9;
+  --surface-elevated: #ffffff;
+
+  /* Текст */
+  --text-primary: #161b15;
+  --text-secondary: #495547;
+  --text-muted: #657363;
+
+  /* Единый акцентный цвет: свежий уверенный салатово-зелёный */
+  --accent: #327f21;
+  --accent-hover: #276818;
+  --accent-soft: rgba(50, 127, 33, 0.12);
+  --accent-border: rgba(50, 127, 33, 0.28);
+  --accent-contrast: #f7f8f5;
+
+  /* Границы и тени */
+  --border: rgba(22, 27, 21, 0.11);
+  --border-strong: rgba(22, 27, 21, 0.2);
+  --shadow-sm: 0 4px 18px rgba(22, 27, 21, 0.05);
+  --shadow-md: 0 18px 46px rgba(22, 27, 21, 0.08);
+  --shadow-lg: 0 28px 70px rgba(22, 27, 21, 0.14);
+  --backdrop: rgba(17, 21, 17, 0.56);
+
+  /* Типографика */
+  --font-display: "Onest", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Golos Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Геометрия и отступы */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --container: 1160px;
+  --nav-height: 74px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Базовые поверхности (без чистого #000000) */
+  --bg: #111511;
+  --surface-card: #192019;
+  --surface-subtle: #202920;
+  --surface-accent: #1d2c19;
+  --surface-elevated: #1e261e;
+
+  /* Текст */
+  --text-primary: #f2f5ef;
+  --text-secondary: #b3c0b0;
+  --text-muted: #889685;
+
+  /* Единый акцентный цвет в тёмной теме */
+  --accent: #8be04a;
+  --accent-hover: #9eea63;
+  --accent-soft: rgba(139, 224, 74, 0.14);
+  --accent-border: rgba(139, 224, 74, 0.34);
+  --accent-contrast: #111511;
+
+  /* Границы и тени */
+  --border: rgba(242, 245, 239, 0.11);
+  --border-strong: rgba(242, 245, 239, 0.22);
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 18px 48px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.5);
+  --backdrop: rgba(8, 11, 8, 0.76);
+}
